@@ -556,6 +556,7 @@ export default function App() {
                     <option value={5}>5 questions (Quick Warm-up)</option>
                     <option value={10}>10 questions (Standard Drill)</option>
                     <option value={15}>15 questions (Full Paper Set)</option>
+                    <option value={20}>20 questions (Endurance Set)</option>
                     <option value={0}>All matching ({filteredPool.length})</option>
                   </select>
                 </div>
