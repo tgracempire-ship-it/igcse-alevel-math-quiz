@@ -1,6 +1,7 @@
 import { BookOpen, CheckCircle2, Lightbulb, AlertCircle } from 'lucide-react';
 import type { MathQuestion } from '../types';
 import { MathBlock, MathText } from './MathText';
+import { GeometryDiagram, hasGeometryDiagram } from './GeometryDiagram';
 
 interface SolutionPanelProps {
   question: MathQuestion;
@@ -54,6 +55,10 @@ export function SolutionPanel({
           </span>{' '}
           <MathText text={diagnosticNote} />
         </div>
+      )}
+
+      {hasGeometryDiagram(question.id) && (
+        <GeometryDiagram questionId={question.id} mode="solution" />
       )}
 
       <div className="steps-block">

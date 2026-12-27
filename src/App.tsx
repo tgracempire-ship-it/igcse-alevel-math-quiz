@@ -25,6 +25,7 @@ import { SolutionPanel } from './components/SolutionPanel';
 import { FormulaDrawer } from './components/FormulaDrawer';
 import { CustomQuestionModal } from './components/CustomQuestionModal';
 import { ThemeSwitcher } from './components/ThemeSwitcher';
+import { GeometryDiagram, hasGeometryDiagram } from './components/GeometryDiagram';
 import {
   clearAllProgress,
   loadAttempts,
@@ -696,6 +697,10 @@ export default function App() {
               <h1 className="question-prompt">
                 <MathText text={currentQuestion.prompt} />
               </h1>
+
+              {hasGeometryDiagram(currentQuestion.id) && (
+                <GeometryDiagram questionId={currentQuestion.id} mode="problem" />
+              )}
 
               <div className="options-grid" role="radiogroup" aria-label="Answer choices">
                 {currentQuestion.options.map((opt, idx) => {

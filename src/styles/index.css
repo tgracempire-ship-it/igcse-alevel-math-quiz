@@ -1797,6 +1797,85 @@ button {
   color: var(--ink-muted);
 }
 
+/* ==================== PICTORIAL GEOMETRY DIAGRAMS ==================== */
+.diagram-frame {
+  margin: 0 0 1.25rem;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-inset);
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.diagram-frame.diagram-solution {
+  background: var(--bg-surface);
+  border-color: var(--accent-primary-border);
+  margin: 0 0 1.1rem;
+}
+
+.diagram-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid var(--border-hairline);
+  background: var(--bg-subtle);
+}
+
+.diagram-solution .diagram-header {
+  background: var(--accent-primary-soft);
+}
+
+.diagram-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.14rem 0.48rem;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-hairline);
+}
+
+.diagram-solution .diagram-badge {
+  background: var(--accent-primary);
+  color: var(--ink-on-accent);
+  border-color: transparent;
+}
+
+.diagram-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.diagram-svg-wrap {
+  padding: 0.65rem 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.diagram-svg-wrap svg {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  font-family: var(--font-sans);
+}
+
+.diagram-caption {
+  padding: 0.55rem 0.85rem;
+  border-top: 1px solid var(--border-hairline);
+  font-size: 0.81rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+  background: var(--bg-inset);
+}
+
 /* ==================== RESPONSIVE ==================== */
 .main-container,
 .paper-card,
